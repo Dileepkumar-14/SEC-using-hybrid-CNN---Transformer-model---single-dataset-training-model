@@ -1,0 +1,11 @@
+torch
+librosa
+numpy
+scikit-learn
+transformers
+soundfile
+tqdm
+joblib
+matplotlib
+seaborn
+imbalanced-learn
